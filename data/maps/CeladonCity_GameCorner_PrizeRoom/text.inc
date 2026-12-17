@@ -14,7 +14,7 @@ CeladonCity_GameCorner_PrizeRoom_Text_WeExchangeCoinsForPrizes::
     .string "Cambiamos tus Monedas por premios.$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_WhichPrize::
-    .string "¿Cúal premio te gustaría?$"
+    .string "¿Cuál premio te gustaría?$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_HereYouGo::
     .string "はい どうぞ$"

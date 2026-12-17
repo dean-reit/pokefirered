@@ -1,6 +1,6 @@
 ViridianCity_House_Text_NicknamingIsFun::
     .string "Inventar apodos es divertido, pero\n"
-    .string "no es nada facíl.\p"
+    .string "no es nada fácil.\p"
     .string "Un nombre ingenioso está bien,\n"
     .string "pero es más fácil recordar\l"
     .string "los nombres sencillos.$"

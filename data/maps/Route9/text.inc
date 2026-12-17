@@ -1,106 +1,106 @@
 Route9_Text_AliciaIntro::
-    .string "¡Tienes Pokémon contigo!\n"            /* (E) "You have Pokémon with you!\n" */
-    .string "¡Eres mí{OA}!$"                        /* (E) "You're mine!$" */
+    .string "¡Tienes Pokémon contigo!\n"
+    .string "¡Eres mí{OA}!$"
 
 Route9_Text_AliciaDefeat::
-    .string "Me engañaste…$"                        /* (E) "You deceived me…$" */
+    .string "Me engañaste…$"
 
 Route9_Text_AliciaPostBattle::
-    .string "El túnel cerca de aquí está\n"         /* (E) "The tunnel coming up is pitch-black\n" */
-    .string "totalmente oscuro.\p"                  /* (E) "inside.\p" */
-    .string "Necesitarás Destello para poder\n"     /* (E) "You'll need FLASH to get through\n" */
-    .string "cruzarlo.$"                            /* (E) "there.$" */
+    .string "El túnel cerca de aquí está\n"
+    .string "totalmente oscuro.\p"
+    .string "Necesitarás Destello para poder\n"
+    .string "cruzarlo.$"
 
 Route9_Text_ChrisIntro::
-    .string "¿Quién anda ahí con esos Pokémon\n"    /* (E) "Who's that walking there with those\n" */
-    .string "de tan buen aspecto?$"                 /* (E) "good-looking Pokémon?$" */
+    .string "¿Quién anda ahí con esos Pokémon\n"
+    .string "de tan buen aspecto?$"
 
 Route9_Text_ChrisDefeat::
-    .string "¡Apagado como una luz!$"               /* (E) "Out like a light!$" */
+    .string "¡Apagado como una luz!$"
 
 Route9_Text_ChrisPostBattle::
-    .string "¡Sigue caminando!$"                    /* (E) "Keep walking!$" */
+    .string "¡Sigue caminando!$"
 
 Route9_Text_DrewIntro::
-    .string "Tomaré el Túnel Roca para ir a\n"      /* (E) "I'm taking the ROCK TUNNEL to\n" */
-    .string "Pueblo Lavanda…$"                      /* (E) "go to LAVENDER…$" */
+    .string "Tomaré el Túnel Roca para ir a\n"
+    .string "Pueblo Lavanda…$"
 
 Route9_Text_DrewDefeat::
-    .string "No me puedo comparar…$"                /* (E) "Can't measure up…$" */
+    .string "No me puedo comparar…$"
 
 Route9_Text_DrewPostBattle::
-    .string "¿Vas a ir al Túnel Roca también?$"     /* (E) "Are you off to ROCK TUNNEL, too?$" */
+    .string "¿Vas a ir al Túnel Roca también?$"
 
 Route9_Text_CaitlinIntro::
-    .string "¡No te atrevas a subestimarme!$"       /* (E) "Don't you dare patronize me!$" */
+    .string "¡No te atrevas a subestimarme!$"
 
 Route9_Text_CaitlinDefeat::
-    .string "¡No!\n"                                /* (E) "No!\n" */
-    .string "Eres demasiado.$"                      /* (E) "You're too much.$" */
+    .string "¡No!\n"
+    .string "Eres demasiado.$"
 
 Route9_Text_CaitlinPostBattle::
-    .string "Obviamente eres talentos{OA}.\n"       /* (E) "You're obviously talented.\n" */
-    .string "¡Buena suerte para ti!$"               /* (E) "Good luck to you!$" */
+    .string "Obviamente eres talentos{OA}.\n"
+    .string "¡Buena suerte para ti!$"
 
 Route9_Text_JeremyIntro::
-    .string "¡Muajaja!\n"                           /* (E) "Bwahaha!\n" */
-    .string "¡Qué bien! ¡Estaba aburrido, eh!$"     /* (E) "Great! I was bored, eh!$" */
+    .string "¡Muajaja!\n"
+    .string "¡Qué bien! ¡Estaba aburrido, eh!$"
 
 Route9_Text_JeremyDefeat::
-    .string "¡No te detengas, eh!\p"                /* (E) "Keep it coming, eh!\p" */
-    .string "Oh, espera.\n"                         /* (E) "Oh wait.\n" */
-    .string "¡Me quede sin Pokémon!$"               /* (E) "I'm out of Pokémon!$" */
+    .string "¡No te detengas, eh!\p"
+    .string "Oh, espera.\n"
+    .string "¡Me quede sin Pokémon!$"
 
 Route9_Text_JeremyPostBattle::
-    .string "¿Sí que tuviste agallas para\n"        /* (E) "You sure had guts standing up to\n" */
-    .string "enfrentarme, eh?$"                     /* (E) "me there, eh?$" */
+    .string "¿Sí que tuviste agallas para\n"
+    .string "enfrentarme, eh?$"
 
 Route9_Text_BriceIntro::
-    .string "¡Jajaja!\n"                            /* (E) "Hahaha!\n" */
-    .string "¿Te crees muy rudo, no es así?$"       /* (E) "Aren't you a little toughie!$" */
+    .string "¡Jajaja!\n"
+    .string "¿Te crees muy rudo, no es así?$"
 
 Route9_Text_BriceDefeat::
-    .string "¿Qué es eso?$"                         /* (E) "What's that?$" */
+    .string "¿Qué es eso?$"
 
 Route9_Text_BricePostBattle::
-    .string "¡Jajaja!\n"                            /* (E) "Hahaha!\n" */
-    .string "¡Los niños deben ser duros!$"          /* (E) "Kids should be tough!$" */
+    .string "¡Jajaja!\n"
+    .string "¡Los niños deben ser duros!$"
 
 Route9_Text_BrentIntro::
-    .string "¡Madrugo todos los días para criar\n"  /* (E) "I got up early every day to raise\n" */
-    .string "a mis Pokémon desde capullos!$"        /* (E) "my Pokémon from cocoons!$" */
+    .string "¡Madrugo todos los días para criar\n"
+    .string "a mis Pokémon desde capullos!$"
 
 Route9_Text_BrentDefeat::
-    .string "¿QUÉ?\p"                               /* (E) "WHAT?\p" */
-    .string "¡Qué gran pérdida de tiempo!$"         /* (E) "What a total waste of time!$" */
+    .string "¿QUÉ?\p"
+    .string "¡Qué gran pérdida de tiempo!$"
 
 Route9_Text_BrentPostBattle::
-    .string "Tengo que atrapar algo más que\n"      /* (E) "I have to collect more than bugs\n" */
-    .string "insectos para volverme más fuerte…$"     /* (E) "to get stronger…$" */
+    .string "Tengo que atrapar algo más que\n"
+    .string "insectos para volverme más fuerte…$"
 
 Route9_Text_AlanIntro::
-    .string "¡Jajajaja!\n"                          /* (E) "Hahahaha!\n" */
-    .string "¡Adelante!$"                           /* (E) "Bring it on!$" */
+    .string "¡Jajajaja!\n"
+    .string "¡Adelante!$"
 
 Route9_Text_AlanDefeat::
-    .string "¡Jajajaja!\n"                          /* (E) "Hahahaha!\n" */
-    .string "¡Me venciste justamente!$"             /* (E) "You beat me fair!$" */
+    .string "¡Jajajaja!\n"
+    .string "¡Me venciste justamente!$"
 
 Route9_Text_AlanPostBattle::
-    .string "¡Jajajaja!\n"                          /* (E) "Hahahaha!\n" */
-    .string "¡Los robustos siempre nos reímos!$"    /* (E) "Us hearty guys always laugh!$" */
+    .string "¡Jajajaja!\n"
+    .string "¡Los robustos siempre nos reímos!$"
 
 Route9_Text_ConnerIntro::
-    .string "¡Vamos, súper Pokémon Insectos!$"      /* (E) "Go, my super BUG Pokémon!$" */
+    .string "¡Vamos, súper Pokémon Insectos!$"
 
 Route9_Text_ConnerDefeat::
-    .string "Mis insectos…$"                        /* (E) "My bugs…$" */
+    .string "Mis insectos…$"
 
 Route9_Text_ConnerPostBattle::
-    .string "¡Si no te gustan los Pokémon\n"        /* (E) "If you don't like BUG Pokémon,\n" */
-    .string "Insectos, me molestas!$"                /* (E) "you bug me!$" */
+    .string "¡Si no te gustan los Pokémon\n"
+    .string "Insectos, me molestas!$"
 
 Route9_Text_RouteSign::
-    .string "Ruta 9\n"                              /* (E) "ROUTE 9\n" */
-    .string "Ciudad Celeste - Túnel Roca$"          /* (E) "CERULEAN CITY - ROCK TUNNEL$" */
+    .string "Ruta 9\n"
+    .string "Ciudad Celeste - Túnel Roca$"
 

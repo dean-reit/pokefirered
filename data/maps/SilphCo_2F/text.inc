@@ -19,7 +19,7 @@ SilphCo_2F_Text_JerryDefeat::
 
 SilphCo_2F_Text_JerryPostBattle::
     .string "¿Puedes resolver este laberinto?\n"
-    .string "¡Déjame decirtelo, no es fácil!$"
+    .string "¡Déjame decírtelo, no es fácil!$"
 
 SilphCo_2F_Text_Grunt1Intro::
     .string "¡No se permiten niños aquí!$"
@@ -63,7 +63,7 @@ Text_ThunderWaveWhichMon::
 Text_ThunderWaveTaught::
     .string "Onda Trueno causa parálisis al\n"
     .string "objetivo.\p"
-    .string "Puede que un Pokémon parálizado no\n"
+    .string "Puede que un Pokémon paralizado no\n"
     .string "sea capaz de moverse en batalla.\p"
     .string "Es un movimiento de tipo\n"
     .string "Eléctrico, así que no funcionará\l"

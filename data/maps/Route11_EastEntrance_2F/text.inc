@@ -31,7 +31,7 @@ Route11_EastEntrance_2F_Text_ExplainItemfinder::
     .string "exactitud.\p"
     .string "Lo que hace es mostrar en que\n"
     .string "dirección está el objeto.\p"
-    .string "Usalo para orientarte, luego\n"
+    .string "Úsalo para orientarte, luego\n"
     .string "revisa el área a mano.$"
 
 Route11_EastEntrance_2F_Text_BigMonAsleepOnRoad::

@@ -187,7 +187,7 @@ OneIsland_PokemonCenter_1F_Text_TryingToFindGem::
     .string "Intente buscar la gema incluso\n"
     .string "mientras estudiaba.\p"
     .string "Como resultado, no hice progreso\n"
-    .string "en mi busqueda, o en mis estudios…\p"
+    .string "en mi búsqueda, o en mis estudios…\p"
     .string "Si dependiera de Bill, no dudo\n"
     .string "que mi investigación avanzaría.\p"
     .string "Pero, esta vez quiero intentar\n"
@@ -248,7 +248,7 @@ OneIsland_PokemonCenter_1F_Text_ThankYouGiveMeTime::
     .string "forma un par con el Rubí…\p"
     .string "{PLAYER}, has pasado por mucho\n"
     .string "para obtener esto, ¿no es así?\p"
-    .string "No tienes que decirmelo. Sé que\n"
+    .string "No tienes que decírmelo. Sé que\n"
     .string "no fue fácil.\p"
     .string "¡Muchas gracias!\p"
     .string "¡Ahora yo trabajaré para ti!\n"
@@ -286,7 +286,7 @@ OneIsland_PokemonCenter_1F_Text_CelioHearingRumorsAboutYou::
     .string "sobre ti.$"
 
 OneIsland_PokemonCenter_1F_Text_BillsFirstMonWasAbra::
-    .string "{PLAYER}, ¿cúal es tu tipo de\n"
+    .string "{PLAYER}, ¿cuál es tu tipo de\n"
     .string "Pokémon favorito?\p"
     .string "Bill es un Pokémaniaco así que los\n"
     .string "adora a todos.\p"

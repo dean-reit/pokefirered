@@ -18,7 +18,7 @@ Route3_Text_ColtonPostBattle::
 Route3_Text_BenIntro::
     .string "¡Hola!\n"
     .string "¡Me gustan los pantalones cortos!\p"
-    .string "¡Soy muy comodos y\n"
+    .string "¡Soy muy cómodos y\n"
     .string "fáciles de usar!$"
 
 Route3_Text_BenDefeat::

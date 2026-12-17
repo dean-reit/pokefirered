@@ -131,7 +131,7 @@ SilphCo_7F_Text_RivalPostBattle::
     .string "¡Bueno, {PLAYER}!\n"
     .string "¡Estoy mejorando y avanzando!\p"
     .string "¡Al revisar mi Pokédex, empiezo a\n"
-    .string "ver cúales son fuertes y cómo\l"
+    .string "ver cuáles son fuertes y cómo\l"
     .string "evolucionan!\p"
     .string "¿Soy un genio o qué?\p"
     .string "Iré a la Liga Pokémon a aplastar\n"

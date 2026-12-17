@@ -4,7 +4,7 @@ OneIsland_KindleRoad_EmberSpa_Text_WaterWarmsMeToCore::
     .string "¡Aaaah! ¡esto es divino!\n"
     .string "¡El agua me calienta por completo!\p"
     .string "Deberías entrar, también.\p"
-    .string "Entra, relajate, ¡y disfruta del\n"
+    .string "Entra, relájate, ¡y disfruta del\n"
     .string "calor!$"
 
 OneIsland_KindleRoad_EmberSpa_Text_EnjoyBowlOfChowder::

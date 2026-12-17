@@ -4,8 +4,8 @@ PewterCity_Mart_Text_BoughtWeirdFishFromShadyGuy::
     .string "¡Es súper débil y costo ¥500!$"
 
 PewterCity_Mart_Text_GoodThingsIfRaiseMonsDiligently::
-    .string "Pueden pasar cosas buenas si crias\n"
+    .string "Pueden pasar cosas buenas si crías\n"
     .string "a tus Pokémon con persistencia.\p"
-    .string "Incluso los debiles pueden\n"
+    .string "Incluso los débiles pueden\n"
     .string "sorprenderte si no los abandonas.$"
 

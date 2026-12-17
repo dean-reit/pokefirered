@@ -29,7 +29,7 @@ Text_MegaPunchTeach::
     .string "Megapuño es el ataque definitivo!\l"
     .string "¿Estás de acuerdo?\p"
     .string "¡Ahora!\n" 
-    .string "¡Déjame enseñarselo a un Pokémon!$"
+    .string "¡Déjame enseñárselo a un Pokémon!$"
 
 Text_MegaPunchDeclined::
     .string "Regresarás cuando entiendas el\n"
@@ -53,10 +53,10 @@ Text_MegaKickTeach::
     .string "Megapatada es el ataque definitivo!\l"
     .string "¿No estás de acuerdo?\p"
     .string "¡Bien!\n"
-    .string "¡Déjame enseñarselo a un Pokémon!$"
+    .string "¡Déjame enseñárselo a un Pokémon!$"
 
 Text_MegaKickDeclined::
-    .string "Vendrás arrastrandote cuando\n"
+    .string "Vendrás arrastrándote cuando\n"
     .string "entiendas el valor de Megapatada.$"
 
 Text_MegaKickWhichMon::

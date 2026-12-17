@@ -150,13 +150,13 @@ PalletTown_ProfessorOaksLab_Text_DeliveredOaksParcel::
 
 PalletTown_ProfessorOaksLab_Text_OakCustomBallIOrdered::
     .string "¡Ah!\n"
-    .string "¡Es la Pokébola perzonalizada que\l"
+    .string "¡Es la Pokébola personalizada que\l"
     .string "había encargado!\p"
     .string "¡Gracias!$"
 
 PalletTown_ProfessorOaksLab_Text_OakHaveRequestForYouTwo::
     .string "Oak: ¡Ah, sí!\n"
-    .string "Quiero perdirles un favor.$"
+    .string "Quiero pedirles un favor.$"
 
 PalletTown_ProfessorOaksLab_Text_OakPokedexOnDesk::
     .string "¡En el escritorio está un invento\n"
@@ -246,7 +246,7 @@ PalletTown_ProfessorOaksLab_Text_PressStartToOpenMenu::
 
 PalletTown_ProfessorOaksLab_Text_SaveOptionInMenu::
     .string "La opción de Guardar está en\n"
-    .string "el Menú. Usala regularmente.$"
+    .string "el Menú. Úsala regularmente.$"
 
 PalletTown_ProfessorOaksLab_Text_AllMonTypesHaveStrongAndWeakPoints::
     .string "Todo tipo de Pokémon tiene puntos\n"

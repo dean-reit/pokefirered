@@ -23,7 +23,7 @@ TwoIsland_JoyfulGameCorner_Text_IsThisOnlyThreeIsland::
     .string "¿Qué tan triste se puede poner?\p"
     .string "Esos payasos…\p"
     .string "Dijeron que estarían esperando en\n"
-    .string "la isla, ¿dónde estan?\p"
+    .string "la isla, ¿dónde están?\p"
     .string "¡Ey, tú! ¿es esta la única\n"
     .string "Isla Tera por aquí?$"
 
@@ -58,7 +58,7 @@ TwoIsland_JoyfulGameCorner_Text_PleaseGoToThreeIsland::
 
 TwoIsland_JoyfulGameCorner_Text_NotRunningAnyGamesToday::
     .string "Lo siento.\n"
-    .string "Los juegos estan cerrados hoy.$"
+    .string "Los juegos están cerrados hoy.$"
 
 TwoIsland_JoyfulGameCorner_Text_GetGamesGoingSoon::
     .string "¡Haremos que los juegos funcionen\n"

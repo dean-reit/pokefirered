@@ -46,4 +46,4 @@ SilphCo_8F_Text_ToRocketBossMonsAreTools::
     .string "Para él, los Pokédex solo son\n"
     .string "herramientas para ser usadas.\p"
     .string "Lo que pasaría si ese tirano se\n"
-    .string "apodera de la compañia…$"
+    .string "apodera de la compañía…$"

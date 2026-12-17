@@ -20,7 +20,7 @@ ThreeIsland_Text_BossIsOnHisWay::
     .string "podrán olvidar!$"
 
 ThreeIsland_Text_GetOffIslandNow::
-    .string "¿¡Q-qué!? ¡jámas!\n"
+    .string "¿¡Q-qué!? ¡jamás!\n"
     .string "¡Sal de la isla ahora!$"
 
 ThreeIsland_Text_WhosGonnaMakeMe::
@@ -75,7 +75,7 @@ ThreeIsland_Text_Biker1Defeat::
 
 ThreeIsland_Text_Biker1PostBattle::
     .string "Aww, hombre…\n"
-    .string "¡No te atrevas a reirte!$"
+    .string "¡No te atrevas a reírte!$"
 
 ThreeIsland_Text_Biker2Intro::
     .string "¿No eres de Kanto?\n"
@@ -85,7 +85,7 @@ ThreeIsland_Text_Biker2Defeat::
     .string "¡Basta de tonterías!$"
 
 ThreeIsland_Text_Biker2PostBattle::
-    .string "¿Qué pasa contigo, enojandote de\n"
+    .string "¿Qué pasa contigo, enojándote de\n"
     .string "esa forma?\p"
     .string "¡Eso no es nada genial!$"
 
@@ -137,7 +137,7 @@ ThreeIsland_Text_YouveGotImpressiveMons::
     .string "contigo.$"
 
 ThreeIsland_Text_LostelleWentOffTowardsBondBridge::
-    .string "Sería fantastico si alguien tan\n"
+    .string "Sería fantástico si alguien tan\n"
     .string "fuerte como tú viviera aquí.\p"
     .string "Espero que al menos te quedes por\n"
     .string "un tiempo.\p"

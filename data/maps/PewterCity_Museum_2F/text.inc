@@ -5,13 +5,13 @@ Text_SeismicTossTeach::
     .string "sabemos tan poco.\p"
     .string "Pero eso debería motivarnos a\n"
     .string "estudiar duro, no tirar la toalla.\p"
-    .string "La unica cosa que deberias tirar…\p"
+    .string "La única cosa que deberías tirar…\p"
     .string "Bueno, ¿que tal Tiro Sísmico?\n"
-    .string "¿Debería enseñarselo a un Pokémon?$"
+    .string "¿Debería enseñárselo a un Pokémon?$"
 
 Text_SeismicTossDeclined::
     .string "¿Ah, no?\n"
-    .string "Seguro de que volveras a pedirlo.$"
+    .string "Seguro de que volverás a pedirlo.$"
 
 Text_SeismicTossWhichMon::
     .string "¿Qué Pokémon quiere aprender\n"
@@ -34,7 +34,7 @@ PewterCity_Museum_1F_Text_BoughtColorTVForMoonLanding::
     .string "poder ver esa noticia.$"
 
 PewterCity_Museum_1F_Text_RunningSpaceExhibitThisMonth::
-    .string "Tenemos una exibición del espacio\n"
+    .string "Tenemos una exhibición del espacio\n"
     .string "este mes.$"
 
 PewterCity_Museum_1F_Text_AskedDaddyToCatchPikachu::

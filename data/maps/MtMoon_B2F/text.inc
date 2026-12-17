@@ -37,7 +37,7 @@ MtMoon_B2F_Text_Grunt1PostBattle::
 
 MtMoon_B2F_Text_Grunt2Intro::
     .string "¡Nosotros, el Equipo Rocket, somos\n"
-    .string "gángsters de Pokémon!\l"
+    .string "gangsters de Pokémon!\l"
     .string "¡Causamos terror con nuestra fuerza!$"
 
 MtMoon_B2F_Text_Grunt2Defeat::

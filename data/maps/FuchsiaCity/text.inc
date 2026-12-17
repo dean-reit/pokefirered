@@ -64,7 +64,7 @@ FuchsiaCity_Text_SlowpokeSign::
 
 FuchsiaCity_Text_LaprasSign::
     .string "Nombre: Lapras\n"
-    .string "Tambíen conocido como el rey\l"
+    .string "También conocido como el rey\l"
     .string "de los mares.$"
 
 FuchsiaCity_Text_OmanyteSign::

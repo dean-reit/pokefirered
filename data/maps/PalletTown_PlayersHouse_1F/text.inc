@@ -25,13 +25,13 @@ PalletTown_PlayersHouse_1F_Text_MovieOnTVFourBoysOnRailroad::
     .string "Hay una película en la TV.\n"
     .string "Cuatro niños están caminando por\l"
     .string "las vías del tren.\p"
-    .string "…Bueno, yo tambien debería irme.$"
+    .string "…Bueno, yo también debería irme.$"
 
 PalletTown_PlayersHouse_1F_Text_MovieOnTVGirlOnBrickRoad::
     .string "Hay una película en la TV.\n"
     .string "Una niña con coletas esta caminando\l"
     .string "por un camino de ladrillos.\p"
-    .string "…Bueno, yo tambien debería irme.$"
+    .string "…Bueno, yo también debería irme.$"
 
 PalletTown_PlayersHouse_1F_Text_OopsWrongSide::
     .string "Ups, lado equivocado…$"

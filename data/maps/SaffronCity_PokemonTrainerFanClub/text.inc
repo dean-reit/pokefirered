@@ -8,7 +8,7 @@ SaffronCity_PokemonTrainerFanClub_Text_YourePlayerWereYourFansNow::
     .string "¡Eres tú!\n"
     .string "¡Eres {PLAYER}!\p"
     .string "¡Estábamos hablando sobre tí!\p"
-    .string "Hablabamos sobre como apareció un{A}\n"
+    .string "Hablábamos sobre como apareció un{A}\n"
     .string "Entrenador{A} increíblemente buen{OA}.\p"
     .string "¡Y es{EA} eres tú!\n"
     .string "¡Eres tan genial!\p"
@@ -144,7 +144,7 @@ SaffronCity_PokemonTrainerFanClub_Text_WantToBeLikeYouOneDay::
 SaffronCity_PokemonTrainerFanClub_Text_EveryoneButMeStoppedBeingYourFan::
     .string "Todos dejaron de ser fans de\n"
     .string "{PLAYER}…\p"
-    .string "¡Pero eso signfica que tengo a\n"
+    .string "¡Pero eso significa que tengo a\n"
     .string "{PLAYER} solo para mí!\p"
     .string "¡Hurra! ¡vamos!\n"
     .string "¡Mi inigualable  {PLAYER}!$"

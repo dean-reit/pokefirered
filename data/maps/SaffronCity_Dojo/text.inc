@@ -1,6 +1,6 @@
 SaffronCity_Dojo_Text_MasterKoichiIntro::
     .string "¡Grr!\p"
-    .string "¡Soy el Maestro del Kárate!\n"
+    .string "¡Soy el Maestro del Karate!\n"
     .string "¡Soy el Líder aquí!\p"
     .string "¿Nos quieres desafiar?\n"
     .string "¡No esperes piedad!\p"
@@ -78,7 +78,7 @@ SaffronCity_Dojo_Text_YouWantHitmonlee::
 
 SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster::
     .string "{PLAYER} recibió {STR_VAR_1}\n"
-    .string "del Maestro del Kárate.$"
+    .string "del Maestro del Karate.$"
 
 SaffronCity_Dojo_Text_YouWantHitmonchan::
     .string "¿Quieres los superpuños de\n"

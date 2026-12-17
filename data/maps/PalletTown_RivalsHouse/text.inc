@@ -56,7 +56,7 @@ PalletTown_RivalsHouse_Text_DontNeedAnyGrooming::
     .string "De acuerdo, solo tomaremos té.$"
 
 PalletTown_RivalsHouse_Text_GroomWhichOne::
-    .string "¿A cúal debería limpiar?$"
+    .string "¿A cuál debería limpiar?$"
 
 PalletTown_RivalsHouse_Text_LookingNiceInNoTime::
     .string "Daisy: Bien, se verá mucho mejor\n"
@@ -75,7 +75,7 @@ PalletTown_RivalsHouse_Text_CantGroomAnEgg::
 
 PalletTown_RivalsHouse_Text_MayISeeFirstMon::
     .string "Daisy: Tus Pokémon aprenderán a\n"
-    .string "quererte si los crias con amor.\p"
+    .string "quererte si los crías con amor.\p"
     .string "Por ejemplo, {PLAYER}, ¿puedo\n"
     .string "ver a tu primer Pokémon?$"
 

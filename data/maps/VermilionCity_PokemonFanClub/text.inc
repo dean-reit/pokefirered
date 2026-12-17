@@ -10,7 +10,7 @@ VermilionCity_PokemonFanClub_Text_PikachuTwiceAsCute::
 VermilionCity_PokemonFanClub_Text_AdoreMySeel::
     .string "¡Simplemente adoro a mi Seel!\n"
     .string "¡Es tan encantador!\p"
-    .string "¡Chilla “Kyuuuh,” cúando lo\n"
+    .string "¡Chilla “Kyuuuh,” cuándo lo\n"
     .string "abrazo!$"
 
 VermilionCity_PokemonFanClub_Text_SeelFarMoreAttractive::
@@ -29,7 +29,7 @@ VermilionCity_PokemonFanClub_Text_DidYouComeToHearAboutMyMons::
     .string "de Pokémon!\p"
     .string "¡He criado a más de cien\n"
     .string "Pokémon!\p"
-    .string "¡Soy muy particular cúando se\n"
+    .string "¡Soy muy particular cuándo se\n"
     .string "trata de Pokémon! ¡Sí que lo soy!\p"
     .string "Así que…\p"
     .string "¿Viniste de visita a escuchar\n"
@@ -43,7 +43,7 @@ VermilionCity_PokemonFanClub_Text_ChairmansStory::
     .string "y además…asombroso…¿no lo crees?…\l"
     .string "oh sí…es…impresionante…\l"
     .string "amable…¡lo amo!\p"
-    .string "Abrazarlo…cúando…duermo…cálido\n"
+    .string "Abrazarlo…cuándo…duermo…cálido\n"
     .string "y suave…espectacular…\l"
     .string "maravilloso…\l"
     .string "…¡Ups! ¡Mira la hora!\l"
@@ -66,7 +66,7 @@ VermilionCity_PokemonFanClub_Text_ExplainBikeVoucher::
     .string "¡Espero que te guste el ciclismo!$"
 
 VermilionCity_PokemonFanClub_Text_ComeBackToHearStory::
-    .string "Oh. ¡Vuelve cúando quieras\n"
+    .string "Oh. ¡Vuelve cuándo quieras\n"
     .string "escuchar mi historia!$"
 
 VermilionCity_PokemonFanClub_Text_DidntComeToSeeAboutMonsAgain::

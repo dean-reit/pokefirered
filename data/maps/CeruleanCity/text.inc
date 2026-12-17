@@ -29,7 +29,7 @@ CeruleanCity_Text_RivalPostBattle::
 CeruleanCity_Text_OhRightLittlePresentAsFavor::
     .string "Oh, sí, cierto.\p"
     .string "Me siento mal por tí. En serio.\n"
-    .string "Siempre estas gateando trás de mi.\p"
+    .string "Siempre estas gateando tras de mi.\p"
     .string "Así que, te daré un pequeño\n"
     .string "regalo cómo un favor.$"
 

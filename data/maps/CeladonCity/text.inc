@@ -88,7 +88,7 @@ Text_SoftboiledTeach::
     .string "Te ví pasar, pero no había tenido\n"
     .string "la oportunidad de hablar contigo.\p"
     .string "Debe ser buena suerte que\n"
-    .string "finalmente nos reunieramos.\p"
+    .string "finalmente nos reuniéramos.\p"
     .string "Quiero celebrar enseñándote\n"
     .string "el movimiento Ovocuración.$"
 

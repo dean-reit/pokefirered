@@ -20,7 +20,7 @@ CeruleanCity_Gym_Text_ExplainCascadeBadge::
     .string "sea, incluso fuera de batalla.\p"
     .string "Puedes cortar pequeños árboles\n"
     .string "para abrir nuevos caminos.\p"
-    .string "Tambíen te daré mi MT favorita.$"
+    .string "También te daré mi MT favorita.$"
 
 CeruleanCity_Gym_Text_ReceivedTM03FromMisty::
     .string "{PLAYER} recibió MT03\n"
@@ -65,7 +65,7 @@ CeruleanCity_Gym_Text_LuisPostBattle::
 CeruleanCity_Gym_Text_GymGuyAdvice::
     .string "¡Yo!\n"
     .string "¡Futur{OA} campe{ONONA}!\p"
-    .string "¡Dejáme darte un consejo!\p"
+    .string "¡Déjame darte un consejo!\p"
     .string "La Líder, Misty, es una profesional\n"
     .string "que usa Pokémon de tipo Agua.\p"
     .string "Puedes drenar toda su agua con\n"

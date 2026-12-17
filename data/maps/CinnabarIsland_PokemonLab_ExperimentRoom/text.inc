@@ -1,7 +1,7 @@
 Text_MetronomeTeach::
     .string "¡Tac-tac-tac!\n"
     .string "Te enseñaré un movimiento genial.\p"
-    .string "Enseñaselo a un Pokémon,\n"
+    .string "Enséñaselo a un Pokémon,\n"
     .string "¡y admira la diversión!\p"
     .string "Se llama Metrónomo.\n"
     .string "¿Te interesa?$"

@@ -26,7 +26,7 @@ SilphCo_4F_Text_RodneyDefeat::
 
 SilphCo_4F_Text_RodneyPostBattle::
     .string "Las puertas están bloqueadas\n"
-    .string "eléctronicamente.\p"
+    .string "electrónicamente.\p"
     .string "Se necesita una Llave Magnética\n"
     .string "para abrir las puertas aquí.$"
 
@@ -34,7 +34,7 @@ SilphCo_4F_Text_Grunt2Intro::
     .string "¡Intrus{OA} avistad{OA}!$"
 
 SilphCo_4F_Text_Grunt2Defeat::
-    .string "¿Quíen eres?$"
+    .string "¿Quién eres?$"
 
 SilphCo_4F_Text_Grunt2PostBattle::
     .string "¡Mejor le aviso al Jefe en el P11!$"

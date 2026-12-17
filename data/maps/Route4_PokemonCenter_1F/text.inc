@@ -45,7 +45,7 @@ Route4_PokemonCenter_1F_Text_IDontGiveRefunds::
 
 Route4_PokemonCenter_1F_Text_ShouldStoreMonsUsingPC::
     .string "A veces, tendrás muchos Pokémon,\n"
-    .string "y no podrás llevartelos a todos.\p"
+    .string "y no podrás llevártelos a todos.\p"
     .string "En ese caso, deberías guardar\n"
     .string "algunos usando cualquier PC.$"
 

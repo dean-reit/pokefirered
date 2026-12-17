@@ -5,7 +5,7 @@ ViridianCity_Mart_Text_YouCameFromPallet::
 ViridianCity_Mart_Text_TakeThisToProfOak::
     .string "¿Conoces al Profesor Oak, cierto?\p"
     .string "Llego una orden suya.\n"
-    .string "¿Se la podrias llevar?$"
+    .string "¿Se la podrías llevar?$"
 
 ViridianCity_Mart_Text_ReceivedOaksParcelFromClerk::
     .string "{PLAYER} recibió el Paquete\n"
@@ -23,4 +23,4 @@ ViridianCity_Mart_Text_GotToBuySomePotions::
     .string "Tengo que comprar algunas\n"
     .string "Pociones.\p"
     .string "Nunca sabes cuándo tus Pokémon\n"
-    .string "necesitarán curarse rapido.$"
+    .string "necesitarán curarse rápido.$"

@@ -1,86 +1,86 @@
 Route10_Text_MarkIntro::
-    .string "¿Wow, viniste hasta aquí?\n"             /* (E) "Wow, you came all the way here?\n" */
-    .string "¿También eres un{OA} Pokémaniac{OA}?\l" /* (E) "Maybe you're a POKéMANIAC, too?\l" */
-    .string "¿Quieres ver mi colección?$"             /* (E) "Want to see my collection?$" */
+    .string "¿Wow, viniste hasta aquí?\n"
+    .string "¿También eres un{OA} Pokémaniac{OA}?\l"
+    .string "¿Quieres ver mi colección?$"
 
 Route10_Text_MarkDefeat::
-    .string "Humph.\n"                                /* (E) "Humph.\n" */
-    .string "¡No estoy molesto!$"                     /* (E) "I'm not angry!$" */
+    .string "Humph.\n"
+    .string "¡No estoy molesto!$"
 
 Route10_Text_MarkPostBattle::
-    .string "¡Tengo más Pokémon raros en casa!$"      /* (E) "I have more rare Pokémon at home!$" */
+    .string "¡Tengo más Pokémon raros en casa!$"
 
 Route10_Text_ClarkIntro::
-    .string "¡Ja-jaja-ja-ja!$"                        /* (E) "Ha-hahah-ah-ha!$" */
+    .string "¡Ja-jaja-ja-ja!$"
 
 Route10_Text_ClarkDefeat::
-    .string "¡Ja-jaja!\n"                             /* (E) "Ha-haha!\n" */
-    .string "¡No me río!\l"                           /* (E) "Not laughing!\l" */
-    .string "¡A-alergia! ¡A-a-a-chú!$"                /* (E) "Ha-hay fever! Haha-ha-choo!$" */
+    .string "¡Ja-jaja!\n"
+    .string "¡No me río!\l"
+    .string "¡A-alergia! ¡A-a-a-chú!$"
 
 Route10_Text_ClarkPostBattle::
-    .string "¡A-a-a-chú!\n"                           /* (E) "Haha-ha-choo!\n" */
-    .string "¡A-chú!\l"                               /* (E) "Ha-choo!\l" */
-    .string "¡A-chú! ¡Agh!$"                          /* (E) "Snort! Snivel!$" */
+    .string "¡A-a-a-chú!\n"
+    .string "¡A-chú!\l"
+    .string "¡A-chú! ¡Agh!$"
 
 Route10_Text_HermanIntro::
-    .string "¡Hola, niñ{OA}!\n"                       /* (E) "Hi, kid!\n" */
-    .string "¿Quieres ver mis Pokémon?$"              /* (E) "Want to see my Pokémon?$" */
+    .string "¡Hola, niñ{OA}!\n"
+    .string "¿Quieres ver mis Pokémon?$"
 
 Route10_Text_HermanDefeat::
-    .string "¡Oh, no!\n"                              /* (E) "Oh, no!\n" */
-    .string "¡Mis Pokémon!$"                          /* (E) "My Pokémon!$" */
+    .string "¡Oh, no!\n"
+    .string "¡Mis Pokémon!$"
 
 Route10_Text_HermanPostBattle::
-    .string "No me agradas.\n"                        /* (E) "I don't like you.\n" */
-    .string "¡No me agrada nadie mejor que yo!$"      /* (E) "I don't like anyone better than me!$" */
+    .string "No me agradas.\n"
+    .string "¡No me agrada nadie mejor que yo!$"
 
 Route10_Text_HeidiIntro::
-    .string "He estado en un Gimnasio Pokémon\n"      /* (E) "I've been out at a Pokémon GYM\n" */
-    .string "varias veces.\p"                         /* (E) "a few times.\p" */
-    .string "…Pero siempre pierdo.$"                  /* (E) "…But I always lose.$" */
+    .string "He estado en un Gimnasio Pokémon\n"
+    .string "varias veces.\p"
+    .string "…Pero siempre pierdo.$"
 
 Route10_Text_HeidiDefeat::
-    .string "¡Ohh!\n"                                 /* (E) "Ohh!\n" */
-    .string "¡Después de tanto entrenamiento!$"       /* (E) "After all my training!$" */
+    .string "¡Ohh!\n"
+    .string "¡Después de tanto entrenamiento!$"
 
 Route10_Text_HeidiPostBattle::
-    .string "Ví a algunos Pokémaniacos\n"             /* (E) "I noticed some POKéMANIACS\n" */
-    .string "merodeando por aquí.\p"                  /* (E) "prowling around.\p" */
-    .string "¿Puedes imaginarlo? ¿Ellos?\n"           /* (E) "Can you imagine? Them?\n" */
-    .string "¿Aquí en las montañas?$"                 /* (E) "Up here in the mountains?$" */
+    .string "Ví a algunos Pokémaniacos\n"
+    .string "merodeando por aquí.\p"
+    .string "¿Puedes imaginarlo? ¿Ellos?\n"
+    .string "¿Aquí en las montañas?$"
 
 Route10_Text_TrentIntro::
-    .string "¡Ah!\n"                                  /* (E) "Ah!\n" */
-    .string "¡El aire de montaña es delicioso!$"      /* (E) "This mountain air is delicious!$" */
+    .string "¡Ah!\n"
+    .string "¡El aire de montaña es delicioso!$"
 
 Route10_Text_TrentDefeat::
-    .string "¡Eso aclaró mi cabeza!$"                 /* (E) "That cleared my head!$" */
+    .string "¡Eso aclaró mi cabeza!$"
 
 Route10_Text_TrentPostBattle::
-    .string "¡Me llené de aire de montaña!$"          /* (E) "I feel bloated on mountain air!$" */
+    .string "¡Me llené de aire de montaña!$"
 
 Route10_Text_CarolIntro::
-    .string "Me siento un poco débil.\n"              /* (E) "I'm feeling a bit faint.\n" */
-    .string "No he escalado desde hace tiempo.$"      /* (E) "I haven't hiked in some time.$" */
+    .string "Me siento un poco débil.\n"
+    .string "No he escalado desde hace tiempo.$"
 
 Route10_Text_CarolDefeat::
-    .string "Estoy demasiado cansada.\n"              /* (E) "I'm too tired.\n" */
-    .string "No estaba lista para esto.$"             /* (E) "I wasn't up for it.$" */
+    .string "Estoy demasiado cansada.\n"
+    .string "No estaba lista para esto.$"
 
 Route10_Text_CarolPostBattle::
-    .string "Los Pokémon aquí en las montañas\n"      /* (E) "The Pokémon here in the mountains\n" */
-    .string "son tan toscos…\p"                       /* (E) "are so chunky…\p" */
-    .string "¡Ojalá existiera un Pokémon\n"           /* (E) "I wish there were pink Pokémon\n" */
-    .string "rosado con flores!$"                     /* (E) "with a floral pattern!$" */
+    .string "Los Pokémon aquí en las montañas\n"
+    .string "son tan toscos…\p"
+    .string "¡Ojalá existiera un Pokémon\n"
+    .string "rosado con flores!$"
 
 Route10_Text_RockTunnelDetourToLavender::
-    .string "Túnel Roca\n"                            /* (E) "ROCK TUNNEL\n" */
-    .string "Desvío a Pueblo Lavanda$"                /* (E) "Detour to LAVENDER TOWN$" */
+    .string "Túnel Roca\n"
+    .string "Desvío a Pueblo Lavanda$"
 
 Route10_Text_RockTunnel::
-    .string "Túnel Roca$"                             /* (E) "ROCK TUNNEL$" */
+    .string "Túnel Roca$"
 
 Route10_Text_PowerPlant::
-    .string "Central Energía$"                        /* (E) "POWER PLANT$" */
+    .string "Central Energía$"
 

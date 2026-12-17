@@ -18,7 +18,7 @@ SSAnne_CaptainsOffice_Text_ThankYouHaveHMForCut::
     .string "Corte si no estuviera tan enfermo…\p"
     .string "¡Ya sé! ¡Puedes tener esto!\n"
     .string "¡Esta Máquina Oculta!\p"
-    .string "¡Enseñale Corte a tu Pokémon, y\n"
+    .string "¡Enséñale Corte a tu Pokémon, y\n"
     .string "podrás ver Corte cuando quieras!$"
 
 SSAnne_CaptainsOffice_Text_ObtainedHM01FromCaptain::

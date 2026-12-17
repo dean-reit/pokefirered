@@ -2,7 +2,7 @@ VermilionCity_PokemonCenter_1F_Text_TrainerMonsStrongerThanWild::
     .string "Aún si son del mismo nivel, los\n"
     .string "Pokémon pueden tener habilidades\l"
     .string "y estadísticas muy distintas.\p"
-    .string "Pokémon críados por un Entrenador\n"
+    .string "Pokémon criados por un Entrenador\n"
     .string "son más fuertes que uno salvaje.$"
 
 VermilionCity_PokemonCenter_1F_Text_PoisonedMonFaintedWhileWalking::

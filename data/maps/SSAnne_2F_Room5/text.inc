@@ -7,5 +7,5 @@ SSAnne_2F_Room5_Text_HaveYouGoneToSafariZone::
 SSAnne_2F_Room5_Text_WeThinkSafariZoneIsAwesome::
     .string "¡Yo y mi papi creemos que la Zona\n"
     .string "Safari es increíble!\l"
-    .string "Ojalá pudieramos ir allá de nuevo.$"
+    .string "Ojalá pudiéramos ir allá de nuevo.$"
 

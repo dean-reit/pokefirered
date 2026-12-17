@@ -4,7 +4,7 @@ ViridianCity_School_Text_TryingToMemorizeNotes::
 
 ViridianCity_School_Text_ReadBlackboardCarefully::
     .string "¡Muy bien!\p"
-    .string "¡Asegurate de leer la pizarra\n"
+    .string "¡Asegúrate de leer la pizarra\n"
     .string "cuidadosamente!$"
 
 ViridianCity_School_Text_NotebookFirstPage::
@@ -83,7 +83,7 @@ ViridianCity_School_Text_ExplainPoison::
 
 ViridianCity_School_Text_ExplainFreeze::
     .string "Al ser congelado, un Pokémon se\n"
-    .string "vuelve totalmente inmovil.\p"
+    .string "vuelve totalmente inmóvil.\p"
     .string "Y seguirá congelado tras la\n"
     .string "batalla.\p"
     .string "Usa el Antihielo para descongelar\n"

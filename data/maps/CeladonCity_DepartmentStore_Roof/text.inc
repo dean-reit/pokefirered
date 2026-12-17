@@ -4,7 +4,7 @@ CeladonCity_DepartmentStore_Roof_Text_ImThirstyGiveHerDrink::
     .string "{FONT_NORMAL}¿Darle una bebida?$"
 
 CeladonCity_DepartmentStore_Roof_Text_GiveWhichDrink::
-    .string "¿Cúal bebida?$"
+    .string "¿Cuál bebida?$"
 
 CeladonCity_DepartmentStore_Roof_Text_YayFreshWaterHaveThis::
     .string "¡Yey!\p"

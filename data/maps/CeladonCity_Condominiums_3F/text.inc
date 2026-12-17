@@ -38,5 +38,5 @@ CeladonCity_Condominiums_3F_Text_ItsScriptBetterNotLookAtEnding::
     .string "¡Es mejor no mirar el final!$"
 
 CeladonCity_Condominiums_3F_Text_GameFreakDevelopmentRoom::
-    .string "Sala de desarollo de GAME FREAK$"
+    .string "Sala de desarrollo de GAME FREAK$"
 

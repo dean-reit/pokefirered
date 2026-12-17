@@ -126,7 +126,7 @@ Route19_Text_LiaDefeat::
 
 Route19_Text_LiaPostBattle::
     .string "Lia: ¿Tienes un hermano menor?\p"
-    .string "Espero que le estes enseñando todo\n"
+    .string "Espero que le estés enseñando todo\n"
     .string "tipo de cosas.$"
 
 Route19_Text_LiaNotEnoughMons::

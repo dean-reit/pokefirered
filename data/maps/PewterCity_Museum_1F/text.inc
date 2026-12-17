@@ -17,7 +17,7 @@ PewterCity_Museum_1F_Text_PleaseEnjoyYourself::
     .string "Disfruta tu visita.$"
 
 PewterCity_Museum_1F_Text_DoYouKnowWhatAmberIs::
-    .string "¡No puedes entar por detrás!\n"
+    .string "¡No puedes entrar por detrás!\n"
     .string "Buen intento, niño, pero no.\p"
     .string "¡Oh, da igual!\n"
     .string "¿Sabes qué es el Ámbar?$"
@@ -34,14 +34,14 @@ PewterCity_Museum_1F_Text_AmberIsFossilizedSap::
     .string "esa cosa pegajosa que sale\l"
     .string "de los árboles.\p"
     .string "La savia antigua se fosilizo con\n"
-    .string "el tiempo y se convirtio en Ámbar.$"
+    .string "el tiempo y se convirtió en Ámbar.$"
 
 @ Unused
 PewterCity_Museum_1F_Text_PleaseGoAround::
     .string "あちらへ　おまわりください$"
 
 PewterCity_Museum_1F_Text_ShouldBeGratefulForLongLife::
-    .string "Deberia ser agradecido por mi\n"
+    .string "Debería ser agradecido por mi\n"
     .string "larga vida.\p"
     .string "¡Nunca pensé que llegaría a ver\n"
     .string "los huesos de un dragón!$"
@@ -52,7 +52,7 @@ PewterCity_Museum_1F_Text_WantYouToGetAmberExamined::
     .string "¡Creo que este pedazo de Ámbar\n"
     .string "contiene ADN de Pokémon!\p"
     .string "Seria un enorme progreso\n"
-    .string "cientifico si se pudiera revivir\l"
+    .string "científico si se pudiera revivir\l"
     .string "a un Pokémon de el.\p"
     .string "Pero, mis compañeros solo ignoran\n"
     .string "lo que tengo que decir.\p"
@@ -61,7 +61,7 @@ PewterCity_Museum_1F_Text_WantYouToGetAmberExamined::
     .string "en algún Centro Pokémon.$"
 
 PewterCity_Museum_1F_Text_ReceivedOldAmberFromMan::
-    .string "{PLAYER} recibio el Ámbar Viejo\n"
+    .string "{PLAYER} recibió el Ámbar Viejo\n"
     .string "del hombre.$"
 
 PewterCity_Museum_1F_Text_GetOldAmberChecked::
@@ -73,7 +73,7 @@ PewterCity_Museum_1F_Text_DontHaveSpaceForThis::
 
 PewterCity_Museum_1F_Text_WeHaveTwoFossilsOnExhibit::
     .string "Tenemos los fósiles de dos Pokémon\n"
-    .string "prehistóricos en excibición.$"
+    .string "prehistóricos en exhibición.$"
 
 PewterCity_Museum_1F_Text_BeautifulPieceOfAmber::
     .string "Hay una hermosa pieza de Ámbar\n"

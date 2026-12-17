@@ -10,7 +10,7 @@ CeladonCity_DepartmentStore_4F_Text_CanRunAwayWithPokeDoll::
     .string "puedes distraerlo con un\l"
     .string "Pokémuñeco.\p"
     .string "Puedes escapar mientras ese\n"
-    .string "Pokémon salvaje esta distraido.$"
+    .string "Pokémon salvaje esta distraído.$"
 
 CeladonCity_DepartmentStore_4F_Text_FloorSign::
     .string "¡Exprésate con regalos!\n"

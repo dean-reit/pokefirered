@@ -121,7 +121,7 @@ VermilionCity_Gym_Text_NopeOnlyTrashHere::
 VermilionCity_Gym_Text_SwitchUnderTrashFirstLockOpened::
     .string "¡Ey! ¡hay un interruptor bajo la\n"
     .string "basura! ¡enciéndelo!\p"
-    .string "¡La primer cerradura se abrío!$"
+    .string "¡La primer cerradura se abrió!$"
 
 VermilionCity_Gym_Text_AnotherSwitchInTrash::
     .string "ガサゴソ‥！\n"
@@ -130,7 +130,7 @@ VermilionCity_Gym_Text_AnotherSwitchInTrash::
     .string "おして　みよう！　‥　ポチッとな$"
 
 VermilionCity_Gym_Text_SecondLockOpened::
-    .string "¡La segunda cerradura se abrío!\n"
+    .string "¡La segunda cerradura se abrió!\n"
     .string "¡La puerta motorizada se abre!$"
 
 VermilionCity_Gym_Text_OnlyTrashLocksWereReset::

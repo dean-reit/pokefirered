@@ -2,7 +2,7 @@ ViridianCity_Gym_Text_GiovanniIntro::
     .string "¡Fuajajaja!\n"
     .string "¡Bienvenid{OA} a mi guarida!\p"
     .string "Al menos lo será hasta que pueda\n"
-    .string "resturar al Equipo Rocket a su\l"
+    .string "restaurar al Equipo Rocket a su\l"
     .string "gloria pasada.\p"
     .string "Pero me encontraste otra vez.\n"
     .string "Que así sea.\l"
@@ -63,7 +63,7 @@ ViridianCity_Gym_Text_YujiDefeat::
 
 ViridianCity_Gym_Text_YujiPostBattle::
     .string "Necesitarás poder para luchar\n"
-    .string "contra nuesto Líder de Gimnasio.$"
+    .string "contra nuestro Líder de Gimnasio.$"
 
 ViridianCity_Gym_Text_AtsushiIntro::
     .string "¡Groaar!\n"

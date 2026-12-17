@@ -20,7 +20,7 @@ Route24_Text_JoinTeamRocket::
     .string "¿Estás segur{OA}?\p"
     .string "¡Vamos, únete a nosotros!\p"
     .string "¡Te estoy diciendo que te unas!\p"
-    .string "…Bien, ¡necesitas que te convezca!\p"
+    .string "…Bien, ¡necesitas que te convenza!\p"
     .string "¡Te haré una oferta que no podrás\n"
     .string "rechazar!$"
 

@@ -2,7 +2,7 @@ ThreeIsland_PokemonCenter_1F_Text_PCNetworkCanLinkWithKanto::
     .string "Ey, ¿escuchaste la noticia?\p"
     .string "La red de PCs ahora se puede\n"
     .string "conectar con las PCs de Kanto.\p"
-    .string "No sé como sucedio eso, ¡pero es\n"
+    .string "No sé como sucedió eso, ¡pero es\n"
     .string "fantástico!$"
 
 ThreeIsland_PokemonCenter_1F_Text_ImpossibleToSurfBetweenIslands::

@@ -9,7 +9,7 @@ VermilionCity_Text_DidYouSeeSSAnneInHarbor::
 
 VermilionCity_Text_SSAnneHasDepartedForYear::
     .string "Así que, ¿el Santa Ana ya partió?\p"
-    .string "Volvera a Carmín cerca de esta\n"
+    .string "Volverá a Carmín cerca de esta\n"
     .string "fecha el próximo año.$"
 
 VermilionCity_Text_BuildingOnThisLand::
@@ -25,7 +25,7 @@ VermilionCity_Text_MachopStompingLandFlat::
     .string "Un Machop aplana la tierra.$"
 
 VermilionCity_Text_SSAnneVisitsOnceAYear::
-    .string "El Santa Ana es un famoso crusero\n"
+    .string "El Santa Ana es un famoso crucero\n"
     .string "de lujo.\p"
     .string "Visita Carmín una vez al año.$"
 
@@ -39,7 +39,7 @@ VermilionCity_Text_SnorlaxBlockingRoute12::
     .string "por un Pokémon durmiente.\p"
     .string "Tome el desvío a través del\n"
     .string "Túnel Roca al Pueblo Lavanda.\p"
-    .string "Policia de Carmín$"
+    .string "Policía de Carmín$"
 
 VermilionCity_Text_PokemonFanClubSign::
     .string "Club de Fans de Pokémon\n"

@@ -1,7 +1,7 @@
 LavenderTown_House2_Text_WantMeToRateNicknames::
     .string "¡Hola, hola!\n"
     .string "¡Soy el Inspector de Apodos!\p"
-    .string "¿Quieres que evalue los apodos de\n"
+    .string "¿Quieres que evalué los apodos de\n"
     .string "tus Pokémon?$"
 
 LavenderTown_House2_Text_CritiqueWhichMonsNickname::
@@ -16,7 +16,7 @@ LavenderTown_House2_Text_GiveItANicerName::
     .string "¿Que te parece?$"
 
 LavenderTown_House2_Text_WhatShallNewNicknameBe::
-    .string "Ah, bien. Entonces, ¿cúal será el\n"
+    .string "Ah, bien. Entonces, ¿cuál será el\n"
     .string "nuevo apodo?$"
 
 LavenderTown_House2_Text_FromNowOnShallBeKnownAsName::

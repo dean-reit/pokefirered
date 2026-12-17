@@ -2,7 +2,7 @@ SaffronCity_Gym_Text_SabrinaIntro::
     .string "Tuve una visión de tu llegada.\p"
     .string "He tenido poderes psíquicos desde\n"
     .string "que era una niña.\p"
-    .string "Empezó con una cuchara que lanzé\n"
+    .string "Empezó con una cuchara que lancé\n"
     .string "y torcí sin pensarlo.\p"
     .string "No me gusta luchar, pero si lo\n"
     .string "deseas, ¡te mostraré mis poderes!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
@@ -92,7 +92,7 @@ SaffronCity_Gym_Text_TyronDefeat::
 
 SaffronCity_Gym_Text_TyronPostBattle::
     .string "Sabrina le ganó al Maestro\n"
-    .string "del Kárate de al lado.$"
+    .string "del Karate de al lado.$"
 
 SaffronCity_Gym_Text_TashaIntro::
     .string "¡Tú y yo, nuestros Pokémon\n"

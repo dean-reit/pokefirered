@@ -46,7 +46,7 @@ SilphCo_11F_Text_GiovanniIntro::
     .string "¡Así que nos volvemos a ver!\p"
     .string "El Presidente y yo discutimos\n"
     .string "una propuesta de negocios vital.\p"
-    .string "Alejate de los asuntos de gente\n"
+    .string "Aléjate de los asuntos de gente\n"
     .string "adulta…\p"
     .string "O, ¡experimenta un mundo de dolor!$"
 

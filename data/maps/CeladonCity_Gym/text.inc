@@ -23,7 +23,7 @@ CeladonCity_Gym_Text_ErikaDefeat::
 CeladonCity_Gym_Text_ErikaPostBattle::
     .string "¿Estás catalogando Pokémon?\n"
     .string "Debo decir que estoy impresionada.\p"
-    .string "Nunca coleccionaria Pokémon que\n"
+    .string "Nunca coleccionaría Pokémon que\n"
     .string "sean poco atractivos.$"
 
 CeladonCity_Gym_Text_ExplainRainbowBadgeTakeThis::

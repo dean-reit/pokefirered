@@ -52,7 +52,7 @@ ViridianCity_Text_ShowYouHowToCatchMons::
     .string "¿Qué es esa caja roja?\p"
     .string "Ah, así que estás trabajando\n"
     .string "en tu Pokédex.\p"
-    .string "Entonces, dejame darte algo de\n"
+    .string "Entonces, déjame darte algo de\n"
     .string "información.\p"
     .string "Cuando atrapes un Pokémon,\n"
     .string "la Pokédex actualizará sus datos\l"
@@ -89,7 +89,7 @@ ViridianCity_Text_HowsTeachyTVHelping::
     .string "Pero lo hice muy cargado.\n"
     .string "Me duele la cabeza…\p"
     .string "Por cierto, ¿te esta ayudando\n"
-    .string "mi vieja Enseñame TV?$"
+    .string "mi vieja Enséñame TV?$"
 
 ViridianCity_Text_MyGrandsonOnTheShow::
     .string "¡Wajaja!\n"
@@ -99,7 +99,7 @@ ViridianCity_Text_MyGrandsonOnTheShow::
 
 ViridianCity_Text_TooBusyForTeachyTV::
     .string "Hm… Estás muy ocupad{OA}, incluso\n"
-    .string "para usar la Enseñame TV…\p"
+    .string "para usar la Enséñame TV…\p"
     .string "El tiempo es oro, y ninguno de\n"
     .string "los dos debería ser malgastado…$"
 

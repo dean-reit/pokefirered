@@ -11,7 +11,7 @@ Route21_North_Text_RonaldPostBattle::
 
 Route21_North_Text_WadeIntro::
 	.string "¡Tengo una gran captura!\n"
-	.string "¿Quierer ver?$"
+	.string "¿Quieres ver?$"
 
 Route21_North_Text_WadeDefeat::
 	.string "Jeje, los Magikarp no son\n"

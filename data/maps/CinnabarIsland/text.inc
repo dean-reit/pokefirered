@@ -8,7 +8,7 @@ CinnabarIsland_Text_BlaineLivedHereSinceBeforeLab::
     .string "se construyera el Laboratorio.$"
 
 CinnabarIsland_Text_ScientistsExperimentInMansion::
-    .string "Hay cientificos que experimentan\n"
+    .string "Hay científicos que experimentan\n"
     .string "en el edificio quemado.\p"
     .string "Ya sabes, ese que llaman\n"
     .string "Mansión Pokémon.$"
@@ -65,11 +65,11 @@ CinnabarIsland_Text_MyPalsBoatArrived::
 CinnabarIsland_Text_IfYouHaveTriPassYouCanGoAgain::
     .string "Ey, ¿no fue ese un viaje largo?\p"
     .string "Parece que mi compañero, Celio,\n"
-    .string "disfrutó de tu compañia.\p"
+    .string "disfrutó de tu compañía.\p"
     .string "Estoy seguro de que te dará la\n"
     .string "bienvenida si lo visitas otra vez.\p"
     .string "Si tienes un Tri-Pase, puedes\n"
     .string "subirte a un transbordador en\l"
     .string "el Puerto Carmín cuando quieras.\p"
-    .string "¡Bien, gracias por tu compañia!$"
+    .string "¡Bien, gracias por tu compañía!$"
 

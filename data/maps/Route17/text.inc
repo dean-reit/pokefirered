@@ -126,7 +126,7 @@ Route17_Text_RouteSign::
 
 Route17_Text_DontThrowGameThrowBalls::
     .string "Es un aviso.\p"
-    .string "¡No lanzes tu juego, mejor lanza\n"
+    .string "¡No lances tu juego, mejor lanza\n"
     .string "Pokébolas!$"
 
 Route17_Text_CyclingRoadSign::

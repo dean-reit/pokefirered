@@ -87,7 +87,7 @@ OneIsland_KindleRoad_Text_SheaPostBattle::
     .string "correr tanto…$"
 
 OneIsland_KindleRoad_Text_HughIntro::
-    .string "¡Vistete apropiadamente para\n"
+    .string "¡Vístete apropiadamente para\n"
     .string "la batalla!\p"
     .string "¡Abandona ese frívolo atuendo!$"
 

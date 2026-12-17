@@ -22,7 +22,7 @@ Route12_FishingHouse_Text_IfYouCatchBigMagikarpShowMe::
     .string "Ahora, tengo algo que pedirte.\p"
     .string "Si atrapas un gran Magikarp con\n"
     .string "esa Caña, quiero verlo.\p"
-    .string "Por más que ame a los peces, tambíen\n"
+    .string "Por más que ame a los peces, también\n"
     .string "amo ver Magikarp gigantescos.$"
 
 Route12_FishingHouse_Text_OhThatsDisappointing::

@@ -23,7 +23,7 @@ Route12_Text_NedIntro::
 
 Route12_Text_NedDefeat::
     .string "¡Tch!\n"
-    .string "Solo un pequeñin…$"
+    .string "Solo un pequeñín…$"
 
 Route12_Text_NedPostBattle::
     .string "¡Espera!\n"

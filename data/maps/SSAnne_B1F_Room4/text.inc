@@ -15,7 +15,7 @@ SSAnne_B1F_Room4_Text_DuncanIntro::
     .string "de marinero está en juego!$"
 
 SSAnne_B1F_Room4_Text_DuncanDefeat::
-    .string "¡Tú spíritu me hundió!$"
+    .string "¡Tú espíritu me hundió!$"
 
 SSAnne_B1F_Room4_Text_DuncanPostBattle::
     .string "¿Viste al Gurú de la Pesca en\n"
