@@ -1,4 +1,4 @@
-const u8 gMoveNames[MOVES_COUNT][MOVE_NAME_LENGTH + 2] = {
+const u8 gMoveNames[MOVES_COUNT][MOVE_NAME_LENGTH + 1] = {
     [MOVE_NONE]          = _("-$$$$$$"),
     [MOVE_POUND]         = _("Golpe"),
     [MOVE_KARATE_CHOP]   = _("Tajo de Karate"),
@@ -187,7 +187,7 @@ const u8 gMoveNames[MOVES_COUNT][MOVE_NAME_LENGTH + 2] = {
     [MOVE_FAINT_ATTACK]  = _("Ataque Sigiloso"),
     [MOVE_SWEET_KISS]    = _("Beso Dulce"),
     [MOVE_BELLY_DRUM]    = _("Tambor"),
-    [MOVE_SLUDGE_BOMB]   = _("Bomba de Residuos"),
+    [MOVE_SLUDGE_BOMB]   = _("Bomba Residuos"),
     [MOVE_MUD_SLAP]      = _("Salpicar Lodo"),
     [MOVE_OCTAZOOKA]     = _("Octazuca"),
     [MOVE_SPIKES]        = _("Púas"),
