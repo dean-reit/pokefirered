@@ -1,8 +1,8 @@
 Route22_Text_EarlyRivalIntro::
-	.string "{RIVAL}: ¡Hey! ¡{PLAYER}!\p"
-	.string "¿Piensas ir a la Liga Pokémon?\n"
+	.string "{RIVAL}: ¡Ey! ¡{PLAYER}!\p"
+	.string "¿Vas a la Liga Pokémon?\n"
 	.string "¡Olvídalo!\p"
-	.string "Problemente no tienes ninguna\n"
+	.string "Seguro que no tienes ninguna\n"
 	.string "Medalla, ¿verdad?\p"
 	.string "El guardia no te dejará pasar\n"
 	.string "sin ellas.\p"
@@ -17,9 +17,9 @@ Route22_Text_EarlyRivalPostBattle::
 	.string "Escuché que la Liga Pokémon está\n"
 	.string "llena de Entrenadores fuertes.\p"
 	.string "Tengo que buscar una forma\n"
-	.string "de superarlos.\p"
-	.string "¡Deberías dejar de perder\n"
-	.string "el tiempo y empezar a moverte!$"
+	.string "de vencerlos.\p"
+	.string "¡Deja de perder el tiempo y\n"
+	.string "muévete!$"
 
 @ Translated in RB as "{RIVAL}: What? Why do I have 2 Pokémon? You should catch some more too!"
 Route22_Text_RivalShouldCatchSomeMons::
@@ -45,11 +45,11 @@ Route22_Text_LateRivalDefeat::
 	.string "¡Solo fui descuidado!$"
 
 Route22_Text_LateRivalPostBattle::
-	.string "Eso me sirvió para calentar.\n"
+	.string "Eso me sirvió para relajarme.\n"
 	.string "¡Estoy listo para la Liga Pokémon!\p"
 	.string "{PLAYER}, necesitas más práctica.\p"
 	.string "¡Aunque ya lo sabías!\n"
-	.string "Me voy. ¡Hasta nunca!$"
+	.string "Me voy. ¡Nos vemos!$"
 
 @ Translated in RB as "{RIVAL}: Hahaha! {PLAYER}! That's your best? You're nowhere near as good as me, pal! Go train some more! You loser!"
 Route22_Text_LateRivalVictory::

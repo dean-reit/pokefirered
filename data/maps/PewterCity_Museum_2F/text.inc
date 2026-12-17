@@ -11,7 +11,7 @@ Text_SeismicTossTeach::
 
 Text_SeismicTossDeclined::
     .string "¿Ah, no?\n"
-    .string "Seguro de que volverás a pedirlo.$"
+    .string "Seguro volverás a pedírmelo.$"
 
 Text_SeismicTossWhichMon::
     .string "¿Qué Pokémon quiere aprender\n"
@@ -27,11 +27,11 @@ PewterCity_Museum_1F_Text_WhatsSpecialAboutMoonStone::
     .string "Solo veo una roca ordinaria.$"
 
 PewterCity_Museum_1F_Text_BoughtColorTVForMoonLanding::
-    .string "¡20 de Julio, 1969!\p"
-    .string "Ese día, la humanidad pisó la luna\n"
+    .string "¡20 de julio de 1969!\p"
+    .string "Ese día, la humanidad pisó la Luna\n"
     .string "por primera vez.\p"
-    .string "Compré una TV a color solo para\n"
-    .string "poder ver esa noticia.$"
+    .string "¡Compré una televisión a color solo\n"
+    .string "para verlo!$"
 
 PewterCity_Museum_1F_Text_RunningSpaceExhibitThisMonth::
     .string "Tenemos una exhibición del espacio\n"

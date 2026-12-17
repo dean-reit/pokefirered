@@ -2,9 +2,9 @@ PewterCity_PokemonCenter_1F_Text_TeamRocketMtMoonImOnPhone::
     .string "¿¡Qué!?\p"
     .string "¿El Equipo Rocket está en\n"
     .string "el Monte Luna?\p"
-    .string "¿Huh?\p"
+    .string "¿Eh?\p"
     .string "¡Estoy en el teléfono!\n"
-    .string "¡Largo!$"
+    .string "¡No me interrumpas!$"
 
 PewterCity_PokemonCenter_1F_Text_Jigglypuff::
     .string "Jigglypuff: ¡Puu pupuu!$"
@@ -23,6 +23,6 @@ PewterCity_PokemonCenter_1F_Text_TradingMyClefairyForPikachu::
 PewterCity_PokemonCenter_1F_Text_TradingPikachuWithKid::
     .string "Estoy intercambiando Pokémon con\n"
     .string "ese niño de ahí.\p"
-    .string "Como tenía dos Pikachu, pense que\n"
-    .string "no haría daño pasarle uno.$"
+    .string "Como tengo dos Pikachu, voy a\n"
+    .string "darle uno.$"
 

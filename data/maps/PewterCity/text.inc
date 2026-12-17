@@ -1,11 +1,11 @@
 Text_DreamEaterTeach::
     .string "¡Uaaaahuuh!\n"
     .string "Debí haberme dormido al sol.\p"
-    .string "Tuvé este sueño raro sobre un\n"
+    .string "Tuvé un sueño raro sobre un\n"
     .string "Drowzee comiendose mi sueño.\p"
     .string "Y…\n"
     .string "Aprendí como comer sueños…\p"
-    .string "¡Agh, esto es demasiado aterrador!\p"
+    .string "¡Agh, esto es aterrador!\p"
     .string "¡Dejame enseñarselo a un Pokémon\n"
     .string "para que pueda olvidarlo!$"
 
@@ -21,8 +21,8 @@ Text_DreamEaterTaught::
     .string "No…puedo comer…más…$"
 
 PewterCity_Text_ClefairyCameFromMoon::
-    .string "Hay un rumor que dice que los\n"
-    .string "Clefairy vienen de la luna.\p"
+    .string "¿Sabes del rumor de que los\n"
+    .string "Clefairy vienen de la luna?\p"
     .string "Aparecieron tras la caída de\n"
     .string "Piedras Lunares en el Monte Luna.$"
 
@@ -30,9 +30,9 @@ PewterCity_Text_BrockOnlySeriousTrainerHere::
     .string "No hay muchos Entrenadores de\n"
     .string "Pokémon serios aquí.\p"
     .string "Todos son como los Caza Insectos,\n"
-    .string "tú sabes, solo aficionados.\p"
+    .string "aficionados jugando.\p"
     .string "Pero Brock, del Gimnasio de\n"
-    .string "Plateada no es así, ni un poco.$"
+    .string "Plateada es diferente.$"
 
 PewterCity_Text_DidYouCheckOutMuseum::
     .string "¿Has estado en el Museo?$"
@@ -48,14 +48,14 @@ PewterCity_Text_ReallyYouHaveToGo::
 PewterCity_Text_ThisIsTheMuseum::
     .string "Este es el Museo.\p"
     .string "Tienes que pagar para entrar, pero\n"
-    .string "vale la pena. ¡Te veo luego!$"
+    .string "vale la pena. ¡Hasta luego!$"
 
 PewterCity_Text_DoYouKnowWhatImDoing::
     .string "¡Pssss!\n"
     .string "¿Sabes que estoy haciendo?$"
 
 PewterCity_Text_ThatsRightItsHardWork::
-    .string "¡Es verdad!\n"
+    .string "¡Eso es!\n"
     .string "¡Es un trabajo duro!$"
 
 PewterCity_Text_SprayingRepelToKeepWildMonsOut::
@@ -73,14 +73,15 @@ PewterCity_Text_GoTakeOnBrock::
 
 PewterCity_Text_TrainerTipsEarningEXP::
     .string "Consejos para Entrenadores\p"
-    .string "Todo Pokémon que luche en batalla\n"
+    .string "Todo Pokémon que entre a una\n"
+    .string "batalla, aunque sea brevemente,\l"
     .string "ganará puntos de Experiencia.$"
 
 PewterCity_Text_CallPoliceIfInfoOnThieves::
     .string "¡AVISO!\p"
-    .string "¡Unos ladrones han estado robando\n"
-    .string "fósiles del Monte Luna!\p"
-    .string "Por favor llama a la Policía de\n"
+    .string "¡Unos ladrones han robado fósiles\n"
+    .string "de Pokémon del Monte Luna!\p"
+    .string "Por favor avisa a la Policía de\n"
     .string "Ciudad Plateada si sabes algo.$"
 
 PewterCity_Text_MuseumOfScience::
@@ -129,7 +130,7 @@ PewterCity_Text_AskedToDeliverThis::
 
 PewterCity_Text_ReceivedRunningShoesFromAide::
     .string "{PLAYER} recibió las\n"
-    .string "Deportivas del Ayudante.$"
+    .string "Deportivas de manos del Ayudante.$"
 
 PewterCity_Text_SwitchedShoesWithRunningShoes::
     .string "{PLAYER} se puso las\n"
@@ -145,11 +146,11 @@ PewterCity_Text_MustBeGoingBackToLab::
     .string "¡Hasta luego!$"
 
 PewterCity_Text_RunningShoesLetterFromMom::
-    .string "Hay una nota pegada…\p"
+    .string "Vienen con una nota…\p"
     .string "Querid{OA} {PLAYER},\p"
-    .string "Aquí hay un par de Deportivas\n"
-    .string "para mi amad{OA} retador{A}.\p"
-    .string "Recuerda, ¡siempre te daré ánimos!\n"
-    .string "¡Nunca te rindas!\p"
+    .string "Aquí tienes un par de Deportivas\n"
+    .string "por tu gran esfuerzo.\p"
+    .string "¡Recuerda, siempre te apoyaré!\n"
+    .string "¡Ánimo!\p"
     .string "Mamá$"
 

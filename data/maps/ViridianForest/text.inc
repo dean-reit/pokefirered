@@ -1,20 +1,20 @@
 ViridianForest_Text_FriendsItchingToBattle::
     .string "¡Vine aquí con unos amigos para\n"
     .string "atrapar Pokémon de tipo Insecto!\p"
-    .string "¡Todos ellos están buscando\n"
-    .string "batallas Pokémon!$"
+    .string "¡Todos están buscando batallas\n"
+    .string "Pokémon!$"
 
 ViridianForest_Text_RickIntro::
     .string "¡Eh! Tú tienes Pokémon!\n"
     .string "¡Vamos!\l"
-    .string "¡Hay que hacer que luchen!$"
+    .string "¡Al ataque!$"
 
 ViridianForest_Text_RickDefeat::
     .string "¡No!\n¡Caterpie no pudo lograrlo!$"
 
 ViridianForest_Text_RickPostBattle::
     .string "¡Ssh! espantarás a los insectos.\n"
-    .string "¿En otra ocasión, de acuerdo?$"
+    .string "Jugamos después, ¿sí?$"
 
 ViridianForest_Text_DougIntro::
     .string "¡Hey!\n"
@@ -23,7 +23,7 @@ ViridianForest_Text_DougIntro::
 
 ViridianForest_Text_DougDefeat::
     .string "¿Oh?\n"
-    .string "¡Ya no me quedan más Pokémon!$"
+    .string "¡Me quedé sin Pokémon!$"
 
 ViridianForest_Text_DougPostBattle::
     .string "¡Esto apesta! ¡Voy a atrapar unos\n"
@@ -38,7 +38,7 @@ ViridianForest_Text_SammyDefeat::
     .string "¡Eres buen{OA} en esto!$"
 
 ViridianForest_Text_SammyPostBattle::
-    .string "A veces, puedes encontrar cosas\n"
+    .string "A veces puedes encontrar cosas\n"
     .string "en el suelo.\p"
     .string "Estoy buscando las cosas que tiré.\n"
     .string "¿Me puedes ayudar?$"
@@ -49,7 +49,7 @@ ViridianForest_Text_AnthonyIntro::
 
 ViridianForest_Text_AnthonyDefeat::
     .string "Oh, vaya.\n"
-    .string "Nada salió bien.$"
+    .string "Qué mal.$"
 
 ViridianForest_Text_AnthonyPostBattle::
     .string "Perdí parte de mi mesada…$"
@@ -69,23 +69,22 @@ ViridianForest_Text_CharliePostBattle::
 ViridianForest_Text_RanOutOfPokeBalls::
     .string "Estaba lanzando Pokébolas para\n"
     .string "atrapar Pokémon, y se me acabaron.\p"
-    .string "Es por eso que nunca puedes tener\n"
-    .string "demasiadas Pokébolas.$"
+    .string "Deberías llevar algunas extra.$"
 
 ViridianForest_Text_AvoidGrassyAreasWhenWeak::
     .string "Consejos para Entrenadores\p"
-    .string "Si tus Pokémon son débiles y\n"
+    .string "Si tus Pokémon se debilitan y\n"
     .string "quieres evitar las batallas,\l"
     .string "¡aléjate de las zonas de hierba!$"
 
 ViridianForest_Text_UseAntidoteForPoison::
-    .string "¡Para el veneno, usa Antídotos!\n"
+    .string "¡Usa Antídoto contra el veneno!\n"
     .string "¡Consíguelo en Tiendas Pokémon!$"
 
 ViridianForest_Text_ContactOakViaPCToRatePokedex::
     .string "Consejos para Entrenadores\p"
     .string "¡Contacta al Prof. Oak vía PC para\n"
-    .string "que tu Pokédex sea evaluada!$"
+    .string "evaluar tu Pokédex!$"
 
 ViridianForest_Text_CantCatchOwnedMons::
     .string "Consejos para Entrenadores\p"
